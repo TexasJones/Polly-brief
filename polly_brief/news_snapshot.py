@@ -495,6 +495,56 @@ def _same_story(a: set, b: set) -> bool:
     return overlap >= 3 or (overlap >= 2 and overlap >= 0.6 * min(len(a), len(b)))
 
 
+# Names too broad to mean "same event" on their own: two stories can both
+# mention China or Texas and have nothing else in common.
+_BROAD_NAMES = _TOKEN_STOPWORDS | set("""
+    america united washington capitol court supreme committee department national
+    election elections primary midterm midterms governor senator speaker leader majority minority
+    attorney general secretary justice black
+    banking china chinese russia russian iran iranian israel ukraine europe european
+    january february march april june july august september october november december
+    monday tuesday wednesday thursday friday saturday sunday today
+    north south east west york jersey mexico hampshire carolina dakota virginia island
+    alabama alaska arizona arkansas california colorado connecticut delaware florida
+    georgia hawaii idaho illinois indiana iowa kansas kentucky louisiana maine maryland
+    massachusetts michigan minnesota mississippi missouri montana nebraska nevada ohio
+    oklahoma oregon pennsylvania rhode tennessee texas utah vermont wisconsin wyoming
+""".split())
+_WORD_RE = re.compile(r"[A-Za-z][A-Za-z'\-]*")
+
+
+def _word_key(word: str) -> str:
+    return word.lower().removesuffix("'s").strip("'-")
+
+
+def _mid_sentence_capitals(text: str) -> set:
+    """Capitalized words that don't open a sentence -- i.e. proper names."""
+    found = set()
+    for sentence in re.split(r"(?<=[.!?:])\s+", text.replace('\u2019', "'")):
+        found |= {_word_key(w) for w in _WORD_RE.findall(sentence)[1:] if w[0].isupper()}
+    return found
+
+
+def _names(title: str, summary: str = '') -> set:
+    """Distinctive proper names in a headline. A word counts when it is
+    capitalized mid-sentence in the summary, or in a sentence-case headline
+    (a Title Case headline capitalizes everything, so it proves nothing)."""
+    words = _WORD_RE.findall(title.replace('\u2019', "'"))
+    confirmed = _mid_sentence_capitals(summary)
+    if any(w[0].islower() and len(w) >= 4 for w in words[1:]):
+        confirmed |= _mid_sentence_capitals(title)
+    names = {_word_key(w) for w in words if w[0].isupper()} & confirmed
+    return {n for n in names if len(n) >= 4} - _BROAD_NAMES
+
+
+def _same_event(a: tuple, b: tuple) -> bool:
+    """(title, summary) pairs about the same event: either the headlines
+    share enough words, or one names a person/company/thing that the other
+    headline names too. Used to give one event only one slot per day."""
+    ta, tb = _tokens(a[0].replace('\u2019', "'")), _tokens(b[0].replace('\u2019', "'"))
+    return _same_story(ta, tb) or bool((_names(*a) & tb) or (_names(*b) & ta))
+
+
 def _entry_datetime(entry) -> Optional[dt.datetime]:
     """Publish time as an aware UTC datetime (feedparser normalizes feed
     timestamps to UTC). None if the item carries no usable timestamp --
@@ -629,10 +679,10 @@ def _pick(candidates: list, pool: list, now: dt.datetime, beat_urls: set = froze
     return scored[0]
 
 
-def _eligible(entries: list, section: str, excluded: set, picked_titles: list,
+def _eligible(entries: list, section: str, excluded: set, picked: list,
               beat_urls: set = frozenset()) -> list:
     """On-topic, not shown by this section recently, not already used
-    (same URL or same story) by another section today. De-duplicated by
+    (same URL or same event) by another section today. De-duplicated by
     URL (feeds overlap)."""
     seen, out = set(), []
     for e in entries:
@@ -641,8 +691,7 @@ def _eligible(entries: list, section: str, excluded: set, picked_titles: list,
         seen.add(e.url)
         if not _is_on_topic(e.title, section, e.summary if e.feed_url in beat_urls else ''):
             continue
-        toks = _tokens(e.title)
-        if any(_same_story(toks, t) for t in picked_titles):
+        if any(_same_event((e.title, e.summary), p) for p in picked):
             continue
         out.append(e)
     return out
@@ -675,14 +724,14 @@ def get_top_stories(per_outlet=100, today: Optional[dt.date] = None,
         _fetch_feed(outlet, url, now, pending_cache,
                     label=f'[pending check {urlparse(url).netloc}{urlparse(url).path}]')
 
-    stories, same_day_urls, picked_titles = [], set(), []
+    stories, same_day_urls, picked = [], set(), []
     for name, emoji in SECTIONS:
         excluded = _excluded_urls_for_section(sections_data, name, today) | same_day_urls
-        choice = _pick(_eligible(by_section[name], name, excluded, picked_titles, beat_urls[name]),
+        choice = _pick(_eligible(by_section[name], name, excluded, picked, beat_urls[name]),
                        pool, now, beat_urls[name])
         source = 'feeds'
         if choice is None:
-            backup = _eligible(_fetch_backup(name, now), name, excluded, picked_titles)
+            backup = _eligible(_fetch_backup(name, now), name, excluded, picked)
             backup.sort(key=lambda e: e.published, reverse=True)
             checks = 0
             for e in backup:
@@ -700,7 +749,7 @@ def get_top_stories(per_outlet=100, today: Optional[dt.date] = None,
                             summary=entry.summary, published_date=_eastern_date(entry.published),
                             coverage=cov)
             same_day_urls.add(entry.url)
-            picked_titles.append(_tokens(entry.title))
+            picked.append((entry.title, entry.summary))
             sections_data.setdefault(name, {})[entry.url] = today.isoformat()
             print(f'    [news] {name}: picked ({source}) {entry.outlet}, '
                   f'{_age_hours(entry.published, now):.0f}h old, covered by {cov} other outlet(s)')
