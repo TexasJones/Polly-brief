@@ -8,8 +8,6 @@ from news_snapshot import TopStory
 from poliodds_snapshot import PoliOdds, OddsLine, VOTEHUB_WEB
 import styles as s
 
-ELECTION_DAY = dt.date(2026, 11, 3)
-
 # Party colors for PoliOdds Watch -- intentionally NOT drawn from
 # TOPIC_COLORS (those brand news sections; DEM/REP need to read as
 # "blue team / red team" at a glance, independent of whatever color a
@@ -47,12 +45,6 @@ def _topic_color(section: str) -> str:
     if isinstance(topic_colors, dict):
         return topic_colors.get(section, accent)
     return accent
-
-
-def _days_until_election(today: dt.date = None) -> int:
-    """Calculate days remaining until election day."""
-    today = today or dt.date.today()
-    return max((ELECTION_DAY - today).days, 0)
 
 
 def _style(name: str, *args, fallback: str = "", **kwargs) -> str:
@@ -763,9 +755,7 @@ def render_brief(pulse: HiringPulse, top_stories: list[TopStory], featured_jobs:
     bg = _c('BG', '#F1F5F9')
     card = _c('CARD', '#FFFFFF')
     accent = _c('ACCENT', '#1E3A8A')
-    white = _c('WHITE', '#FFFFFF')
     hairline = _c('HAIRLINE', '#E2E8F0')
-    headline_font = _c('HEADLINE_FONT', 'Georgia, serif')
     body_font = _c('BODY_FONT', '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif')
 
     muted_default_css = f"font-size: 14px; color: {muted};"
@@ -864,8 +854,6 @@ def render_brief(pulse: HiringPulse, top_stories: list[TopStory], featured_jobs:
     word_count, read_minutes = _estimate_read_time(read_time_stories, quote_text)
     read_time_label = f"{word_count:,} words, a {read_minutes}-min. read"
 
-    days_left = _days_until_election(today)
-
     topic_colors = _c('TOPIC_COLORS', {})
     if not isinstance(topic_colors, dict):
         topic_colors = {}
@@ -956,14 +944,8 @@ def render_brief(pulse: HiringPulse, top_stories: list[TopStory], featured_jobs:
         f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{story_rows}</table>',
         '</td></tr>',
         pr_story_section,
-        _divider(),
-        '<tr><td class="polly-pad" style="padding: 0 40px">',
-        '<div style="background-color: #0F172A; border-radius: 12px; padding: 24px; text-align: center">',
-        f'{_section_heading("📅", "Election Countdown", color=white, gap=8)}',
-        f'<div style="font-size: 44px; font-weight: 900; color: {white}; font-family: {headline_font}; letter-spacing: -1px; line-height: 1;">{days_left}</div>',
-        '<div style="font-size: 11px; color: #94A3B8; text-transform: uppercase; letter-spacing: 0.8px; margin-top: 8px; font-weight: 700;">Days Until Election Day</div>',
-        '</div></td></tr>',
         quote_section,
+        _divider(),
         '<tr><td class="polly-pad" style="padding: 24px 40px 16px 40px; text-align: center">',
         f'<div style="font-size: 13px; font-weight: 700; color: {ink}; margin-bottom: 10px;">Know someone job hunting in politics?</div>',
         f'<a href="{_esc(_share_link())}" style="display: inline-block; border: 1.5px solid {ink}; '
