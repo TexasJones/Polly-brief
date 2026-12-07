@@ -1,7 +1,6 @@
 {
   "sections": {
     "Campaigns": {
-      "https://thehill.com/homenews/campaign/6214689-colom-leads-hyde-smith/": "2026-11-12",
       "https://news.ballotpedia.org/2026/11/16/campaigns-submit-signatures-for-2027-maine-sex-based-sports-eligibility-initiative-and-2028-massachusetts-abortion-referendum/": "2026-11-16",
       "https://thehill.com/homenews/campaign/6224056-james-comer-kentucky-governor-run/": "2026-11-17",
       "https://thehill.com/homenews/campaign/6176074-peltola-wins-alaska-senate/": "2026-11-18",
@@ -13,10 +12,10 @@
       "https://thehill.com/homenews/campaign/6248006-nikki-haley-2028-presidential-election/": "2026-11-30",
       "https://www.nbcnews.com/politics/congress/jd-vance-abdul-el-sayed-meet-clashing-midterm-campaign-trail-rcna612101": "2026-12-01",
       "https://thehill.com/homenews/campaign/6252053-who-could-win-democratic-nomination/": "2026-12-02",
-      "https://abcnews.com/Politics/wireStory/national-redistricting-battle-resumes-mississippi-weighs-new-supreme-138608815": "2026-12-03"
+      "https://abcnews.com/Politics/wireStory/national-redistricting-battle-resumes-mississippi-weighs-new-supreme-138608815": "2026-12-03",
+      "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz": "2026-12-07"
     },
     "AI+Policy": {
-      "https://thehill.com/homenews/senate/6215009-senator-cramer-calls-nvidia-ceo-resignation/": "2026-11-12",
       "https://www.theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down": "2026-11-16",
       "https://thehill.com/policy/technology/6223454-nvidia-board-rejects-huang-return/": "2026-11-17",
       "https://www.politico.com/news/2026/11/17/jensen-huangs-return-is-off-the-table-nvidia-chair-says-01171687": "2026-11-18",
@@ -28,10 +27,10 @@
       "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/": "2026-11-30",
       "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": "2026-12-01",
       "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": "2026-12-02",
-      "https://thehill.com/policy/technology/6256046-jensen-huang-senate-banking-committee-testimony/": "2026-12-03"
+      "https://thehill.com/policy/technology/6256046-jensen-huang-senate-banking-committee-testimony/": "2026-12-03",
+      "https://thehill.com/homenews/senate/6262945-tom-cotton-howard-lutnick-nvidia-commerce-department-scandal/": "2026-12-07"
     },
     "Energy": {
-      "https://insideclimatenews.org/news/12112026/pennsylvania-democrat-trifecta-clean-energy-affordability/": "2026-11-12",
       "https://www.utilitydive.com/spons/utilities-dont-need-cheaper-vendors-they-need-to-stop-guessing/874537/": "2026-11-16",
       "https://thehill.com/policy/transportation/6223078-airfare-gas-prices-thanksgiving-holiday-travel-predictions/": "2026-11-17",
       "https://insideclimatenews.org/news/18112026/western-pennsylvania-residents-unplugged-oil-wells/": "2026-11-18",
@@ -43,10 +42,10 @@
       "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/": "2026-11-30",
       "https://thehill.com/policy/energy-environment/6249675-democratic-party-unity-test/": "2026-12-01",
       "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress": "2026-12-02",
-      "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill": "2026-12-03"
+      "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill": "2026-12-03",
+      "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/": "2026-12-07"
     },
     "Economy": {
-      "https://thehill.com/homenews/administration/6213592-bessent-moves-military-base/": "2026-11-12",
       "https://fortune.com/2026/11/16/nvidia-stock-jensen-huang-return-odds-musk/": "2026-11-16",
       "https://www.semafor.com/article/11/16/2026/united-airlines-major-us-banks-report-system-outages": "2026-11-17",
       "https://thehill.com/business/6226457-nvidia-q3-earnings-strong/": "2026-11-18",
@@ -58,10 +57,10 @@
       "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html": "2026-11-30",
       "https://www.cbsnews.com/video/nearly-25-billion-packages-expected-ship-holiday-season/": "2026-12-01",
       "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676": "2026-12-02",
-      "https://thehill.com/policy/technology/6254889-nvidia-ceo-jensen-huang-senate-testimony/": "2026-12-03"
+      "https://thehill.com/policy/technology/6254889-nvidia-ceo-jensen-huang-senate-testimony/": "2026-12-03",
+      "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/": "2026-12-07"
     },
     "Legislative": {
-      "https://rollcall.com/2026/11/11/scott-colom-wins-mississippi-senate-election/": "2026-11-12",
       "https://thehill.com/homenews/house/6219857-democrats-clash-funding-iran/": "2026-11-16",
       "https://thehill.com/the-120/6223661-jeffries-speakership-challenges-democrats-disputes/": "2026-11-17",
       "https://www.politico.com/live-updates/2026/11/17/congress/comer-makes-kentucky-governor-bid-official-01170838": "2026-11-18",
@@ -73,10 +72,10 @@
       "https://thehill.com/homenews/senate/6243822-warren-silent-van-hollen-challenge/": "2026-11-30",
       "https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891": "2026-12-01",
       "https://thehill.com/homenews/house/6253071-ayanna-pressley-medical-emergency/": "2026-12-02",
-      "https://www.politico.com/live-updates/2026/12/03/congress/huang-faces-the-music-01190850": "2026-12-03"
+      "https://www.politico.com/live-updates/2026/12/03/congress/huang-faces-the-music-01190850": "2026-12-03",
+      "https://thehill.com/homenews/senate/6261923-abdul-elsayed-crown-publishing-book/": "2026-12-07"
     },
     "Media": {
-      "https://www.mediaite.com/politics/i-saw-you-right-here-with-minutes-to-spare-tmz-dc-reporter-grills-house-dem-who-blamed-traffic-for-missing-hegseth-vote/": "2026-11-12",
       "https://www.poynter.org/business-work/2026/ohio-investigation-dangerous-dog-laws-averys-law/": "2026-11-16",
       "https://www.poynter.org/news-release/2026/poynter-announces-30-journalists-selected-for-inaugural-brain-health-reporting-fellowship/": "2026-11-17",
       "https://www.mediaite.com/media/tv/thats-horrific-cnns-jake-tapper-shocked-as-paris-hilton-says-more-than-half-of-all-congresswomen-have-sexual-deepfakes-online/": "2026-11-18",
@@ -88,10 +87,10 @@
       "https://www.poynter.org/business-work/2026/what-the-blue-wave-means-for-local-news/": "2026-11-30",
       "https://thehill.com/policy/sports-gaming/6249518-knicks-blast-ny-times-trump-white-house-story/": "2026-12-01",
       "https://www.mediaite.com/media/tv/cnns-mau-raju-reveals-congress-insiders-are-flatly-refusing-to-reveal-details-about-jensen-huang-testimony/": "2026-12-02",
-      "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/": "2026-12-03"
+      "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/": "2026-12-03",
+      "https://www.mediaite.com/politics/trump-is-using-tiktoks-300-million-settlement-with-the-federal-government-to-fund-his-construction-projects-report/": "2026-12-07"
     },
     "PR & Comms Industry": {
-      "https://www.provokemedia.com/podcast/article/provoke-podcast-andrew-bleeker-on-lessons-to-be-learned-from-the-midterms": "2026-11-12",
       "https://www.provokemedia.com/latest/article/danaher-s-jo%C3%A3o-belo-moves-to-mars-snacking-to-lead-corporate-affairs": "2026-11-16",
       "https://www.provokemedia.com/latest/article/finn-partners-to-lead-azerbaijan-tourism-account-across-key-european-markets": "2026-11-17",
       "https://www.provokemedia.com/latest/article/provoke-media-cco-podcast-hyundai's-trevor-hale": "2026-11-18",
