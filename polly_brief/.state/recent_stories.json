@@ -1,7 +1,6 @@
 {
   "sections": {
     "Campaigns": {
-      "https://news.ballotpedia.org/2026/11/18/mary-peltola-defeated-incumbent-sen-daniel-s-sullivan-r-and-two-other-candidates-in-the-general-election-for-the-u-s-senate-in-alaska/": "2026-11-19",
       "https://abcnews.com/Politics/wireStory/democrats-clinch-historic-house-majority-258-seats-largest-138361835": "2026-11-23",
       "https://www.cbsnews.com/news/2028-presidential-race-democratic-debates/": "2026-11-24",
       "https://www.cbsnews.com/news/trump-rudy-giuliani-presidential-medal-of-freedom-white-house/": "2026-11-25",
@@ -13,10 +12,10 @@
       "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz": "2026-12-07",
       "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors": "2026-12-08",
       "https://news.ballotpedia.org/2026/12/08/u-s-supreme-court-hears-arguments-in-case-challenging-arizonas-documentary-proof-of-citizenship-voter-list-maintenance-laws-2/": "2026-12-09",
-      "https://thehill.com/homenews/campaign/6269620-khanna-el-sayed-van-hollen-turner-fain/": "2026-12-10"
+      "https://thehill.com/homenews/campaign/6269620-khanna-el-sayed-van-hollen-turner-fain/": "2026-12-10",
+      "https://www.cbsnews.com/news/dnc-2028-philadelphia/": "2026-12-14"
     },
     "AI+Policy": {
-      "https://thehill.com/policy/technology/6227405-nvidia-jensen-huang-return-unlikely-affair-scandals/": "2026-11-19",
       "https://www.politico.com/news/2026/11/22/catholic-church-ai-regulation-lobbying-01179266": "2026-11-23",
       "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang": "2026-11-24",
       "https://thehill.com/policy/technology/6241299-nvidia-huang-reinstatement-china-chips/": "2026-11-25",
@@ -28,10 +27,10 @@
       "https://thehill.com/homenews/senate/6262945-tom-cotton-howard-lutnick-nvidia-commerce-department-scandal/": "2026-12-07",
       "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": "2026-12-08",
       "https://www.semafor.com/article/12/09/2026/anthropic-bans-models-from-being-used-to-break-cryptography": "2026-12-09",
-      "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions": "2026-12-10"
+      "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions": "2026-12-10",
+      "https://thehill.com/homenews/house/6277381-himes-rubio-memo/": "2026-12-14"
     },
     "Energy": {
-      "https://insideclimatenews.org/news/19112026/florida-stanton-coal-plant-trump-emergency-orders/": "2026-11-19",
       "https://insideclimatenews.org/news/23112026/inside-climate-podcast-glimmers-of-hope/": "2026-11-23",
       "https://www.politico.com/news/2026/11/23/army-toxic-explosives-iowa-epa-bomb-01181258": "2026-11-24",
       "https://insideclimatenews.org/news/25112026/maine-storms-power-bill-costs/": "2026-11-25",
@@ -43,10 +42,10 @@
       "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/": "2026-12-07",
       "https://thehill.com/policy/energy-environment/6263959-trump-east-potomac-golf-course-case-baaja-permitting-reform/": "2026-12-08",
       "https://www.politico.com/news/2026/12/09/pipeline-trump-permitting-new-york-01199470": "2026-12-09",
-      "https://insideclimatenews.org/news/10122026/pennsylvania-democrats-100-day-solar-strategy/": "2026-12-10"
+      "https://insideclimatenews.org/news/10122026/pennsylvania-democrats-100-day-solar-strategy/": "2026-12-10",
+      "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/": "2026-12-14"
     },
     "Economy": {
-      "https://thehill.com/homenews/administration/6229360-live-updates-trump-xi-putin-china-summit-crypto-alaska-tech-outages/": "2026-11-19",
       "https://fortune.com/2026/11/23/scott-bessent-trump-jensen-huang-nvidia-leadership/": "2026-11-23",
       "https://www.cbsnews.com/video/jensen-huangs-announced-return-sends-shares-skyrocketing/": "2026-11-24",
       "https://thehill.com/homenews/administration/6241139-trump-nvidia-huang-return-profits/": "2026-11-25",
@@ -58,10 +57,10 @@
       "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/": "2026-12-07",
       "https://www.cbsnews.com/news/23-hour-stock-trading-how-it-works/": "2026-12-08",
       "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/": "2026-12-09",
-      "https://thehill.com/business/6269530-watch-live-kevin-warsh-federal-reserve-rate-increase-press-conference/": "2026-12-10"
+      "https://thehill.com/business/6269530-watch-live-kevin-warsh-federal-reserve-rate-increase-press-conference/": "2026-12-10",
+      "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html": "2026-12-14"
     },
     "Legislative": {
-      "https://www.politico.com/live-updates/2026/11/18/congress/hakeem-jeffries-speaker-nomination-01172291": "2026-11-19",
       "https://thehill.com/homenews/house/6236301-democrats-secure-house-majority/": "2026-11-23",
       "https://thehill.com/homenews/house/6238399-jimmy-gomez-congress-resignation/": "2026-11-24",
       "https://thehill.com/policy/technology/6240078-top-house-democrat-calls-for-public-hearing-with-jensen-huang/": "2026-11-25",
@@ -73,10 +72,10 @@
       "https://thehill.com/homenews/senate/6261923-abdul-elsayed-crown-publishing-book/": "2026-12-07",
       "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/": "2026-12-08",
       "https://www.politico.com/live-updates/2026/12/08/congress/senate-dems-negotiate-term-limits-plan-01200397": "2026-12-09",
-      "https://thehill.com/homenews/senate/6270431-cassidy-trump-impeachment-conviction-vote/": "2026-12-10"
+      "https://thehill.com/homenews/senate/6270431-cassidy-trump-impeachment-conviction-vote/": "2026-12-10",
+      "https://www.politico.com/live-updates/2026/12/14/congress/year-end-bills-wait-on-defense-deal-01209212": "2026-12-14"
     },
     "Media": {
-      "https://thehill.com/homenews/media/6229710-china-blocks-bloomberg-reporter-trump-question/": "2026-11-19",
       "https://thehill.com/homenews/campaign/6236405-dnc-plans-2028-primary-debates/": "2026-11-23",
       "https://www.niemanlab.org/2026/11/newsletters-obits-and-the-worlds-longest-yard-sale-how-some-local-news-sites-saw-their-traffic-spike/": "2026-11-24",
       "https://thehill.com/homenews/media/6239781-donald-trump-jensen-huang-national-security-nvidia-return-wall-street-journal-editorial-board/": "2026-11-25",
@@ -88,10 +87,10 @@
       "https://www.mediaite.com/politics/trump-is-using-tiktoks-300-million-settlement-with-the-federal-government-to-fund-his-construction-projects-report/": "2026-12-07",
       "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/": "2026-12-08",
       "https://www.mediaite.com/media/tv/jimmy-kimmel-mocks-cnbcs-jim-cramer-for-on-air-nvidia-meltdown-did-jensen-huang-cheat-on-him-too/": "2026-12-09",
-      "https://www.poynter.org/business-work/2026/pbs-public-television-professional-wrestling-local-programming/": "2026-12-10"
+      "https://www.poynter.org/business-work/2026/pbs-public-television-professional-wrestling-local-programming/": "2026-12-10",
+      "https://www.mediaite.com/media/news/do-you-think-the-penalty-should-be-harsher-mamdani-confronted-about-jacky-liang-murder-on-meet-the-press/": "2026-12-14"
     },
     "PR & Comms Industry": {
-      "https://www.provokemedia.com/latest/article/spreckley-red-rose-and-my-friday-expand-joint-uk-eu-policy-offer": "2026-11-19",
       "https://www.provokemedia.com/latest/article/corporate-people-news-in-brief-(november-23-2026)": "2026-11-23",
       "https://www.provokemedia.com/latest/article/sacred-cows-dude-where-s-my-idea": "2026-11-24",
       "https://www.provokemedia.com/latest/article/syneos-health-communications-promotes-nicky-walsby-to-lead-europe": "2026-11-25",
