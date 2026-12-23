@@ -1,7 +1,6 @@
 {
   "sections": {
     "Campaigns": {
-      "https://www.nbcnews.com/politics/congress/jd-vance-abdul-el-sayed-meet-clashing-midterm-campaign-trail-rcna612101": "2026-12-01",
       "https://thehill.com/homenews/campaign/6252053-who-could-win-democratic-nomination/": "2026-12-02",
       "https://abcnews.com/Politics/wireStory/national-redistricting-battle-resumes-mississippi-weighs-new-supreme-138608815": "2026-12-03",
       "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz": "2026-12-07",
@@ -13,10 +12,10 @@
       "https://news.ballotpedia.org/2026/12/16/heres-what-ballotpedia-found-about-how-fast-states-reported-unofficial-election-results-after-the-november-election/": "2026-12-16",
       "https://www.nbcnews.com/politics/2026-election/alaska-authorities-end-probe-senate-race-no-crime-evidence-peltola-rcna615013": "2026-12-17",
       "https://news.ballotpedia.org/2026/12/21/18-states-and-washington-d-c-had-their-highest-midterm-turnout-since-2002/": "2026-12-21",
-      "https://www.cbsnews.com/news/gov-elect-amy-klobuchar-to-appoint-rep-kelly-morrison-to-senate/": "2026-12-22"
+      "https://www.cbsnews.com/news/gov-elect-amy-klobuchar-to-appoint-rep-kelly-morrison-to-senate/": "2026-12-22",
+      "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951": "2026-12-23"
     },
     "AI+Policy": {
-      "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": "2026-12-01",
       "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": "2026-12-02",
       "https://thehill.com/policy/technology/6256046-jensen-huang-senate-banking-committee-testimony/": "2026-12-03",
       "https://thehill.com/homenews/senate/6262945-tom-cotton-howard-lutnick-nvidia-commerce-department-scandal/": "2026-12-07",
@@ -28,10 +27,10 @@
       "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic": "2026-12-16",
       "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia": "2026-12-17",
       "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls": "2026-12-21",
-      "https://thehill.com/policy/technology/6294145-democrats-timothee-chalamet-ai-guardrails-push/": "2026-12-22"
+      "https://thehill.com/policy/technology/6294145-democrats-timothee-chalamet-ai-guardrails-push/": "2026-12-22",
+      "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/": "2026-12-23"
     },
     "Energy": {
-      "https://thehill.com/policy/energy-environment/6249675-democratic-party-unity-test/": "2026-12-01",
       "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress": "2026-12-02",
       "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill": "2026-12-03",
       "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/": "2026-12-07",
@@ -43,10 +42,10 @@
       "https://www.politico.com/news/2026/12/16/why-texas-democrats-are-seeing-purple-01213049": "2026-12-16",
       "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/": "2026-12-17",
       "https://insideclimatenews.org/news/21122026/marylands-public-health-advocates-share-fossil-fuel-lobbyists/": "2026-12-21",
-      "https://insideclimatenews.org/news/22122026/florida-utility-will-continue-burning-coal/": "2026-12-22"
+      "https://insideclimatenews.org/news/22122026/florida-utility-will-continue-burning-coal/": "2026-12-22",
+      "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/": "2026-12-23"
     },
     "Economy": {
-      "https://www.cbsnews.com/video/nearly-25-billion-packages-expected-ship-holiday-season/": "2026-12-01",
       "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676": "2026-12-02",
       "https://thehill.com/policy/technology/6254889-nvidia-ceo-jensen-huang-senate-testimony/": "2026-12-03",
       "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/": "2026-12-07",
@@ -58,10 +57,10 @@
       "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761": "2026-12-16",
       "https://www.semafor.com/article/12/16/2026/trump-administration-says-it-can-still-pursue-layoffs-after-settlement-over-doge-cuts": "2026-12-17",
       "https://thehill.com/homenews/administration/6293531-scott-questions-lutnick-testimony/": "2026-12-21",
-      "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/": "2026-12-22"
+      "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/": "2026-12-22",
+      "https://thehill.com/regulation/court-battles/6297422-ftc-pennsylvania-utah-roblox-lawsuit-safety/": "2026-12-23"
     },
     "Legislative": {
-      "https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891": "2026-12-01",
       "https://thehill.com/homenews/house/6253071-ayanna-pressley-medical-emergency/": "2026-12-02",
       "https://www.politico.com/live-updates/2026/12/03/congress/huang-faces-the-music-01190850": "2026-12-03",
       "https://thehill.com/homenews/senate/6261923-abdul-elsayed-crown-publishing-book/": "2026-12-07",
@@ -73,10 +72,10 @@
       "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/": "2026-12-16",
       "https://thehill.com/homenews/house/6286970-house-epstein-files-transparency-act-2-trump-veto-override-vote/": "2026-12-17",
       "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/": "2026-12-21",
-      "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/": "2026-12-22"
+      "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/": "2026-12-22",
+      "https://thehill.com/homenews/house/6297861-democrats-to-revive-house-diversity-office/": "2026-12-23"
     },
     "Media": {
-      "https://thehill.com/policy/sports-gaming/6249518-knicks-blast-ny-times-trump-white-house-story/": "2026-12-01",
       "https://www.mediaite.com/media/tv/cnns-mau-raju-reveals-congress-insiders-are-flatly-refusing-to-reveal-details-about-jensen-huang-testimony/": "2026-12-02",
       "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/": "2026-12-03",
       "https://www.mediaite.com/politics/trump-is-using-tiktoks-300-million-settlement-with-the-federal-government-to-fund-his-construction-projects-report/": "2026-12-07",
@@ -88,10 +87,10 @@
       "https://www.poynter.org/educators-students/2026/community-college-student-journalism-local-news/": "2026-12-16",
       "https://www.mediaite.com/media/news/cnns-elie-honig-predicts-supreme-court-will-reverse-83-million-verdict-against-trump/": "2026-12-17",
       "https://www.poynter.org/reporting-editing/2026/tv-journalists-building-audiences-social-media/": "2026-12-21",
-      "https://thehill.com/blogs/in-the-know/6295137-avengers-doomsday-record-breaking-despite-poor-reviews/": "2026-12-22"
+      "https://thehill.com/blogs/in-the-know/6295137-avengers-doomsday-record-breaking-despite-poor-reviews/": "2026-12-22",
+      "https://www.poynter.org/reporting-editing/2026/mirin-fader-years-best-sports-writing-anthology/": "2026-12-23"
     },
     "PR & Comms Industry": {
-      "https://www.prweek.com/article/1976529/teneo-hires-ex-us-secretary-state-antony-blinken": "2026-12-01",
       "https://www.provokemedia.com/latest/article/steve-john-joins-kpmg-to-lead-corporate-affairs": "2026-12-02",
       "https://www.provokemedia.com/latest/article/attention-industries-launches-new-offer-as-ceo-sam-barcroft-exits": "2026-12-03",
       "https://www.provokemedia.com/latest/article/palantir-names-daniel-roberts-to-lead-policy-communications-in-dc": "2026-12-08",
@@ -101,7 +100,8 @@
       "https://www.provokemedia.com/article/hyundai-india-elevates-siddhartha-p-saikia-to-head-of-brand-and-communications/": "2026-12-16",
       "https://www.provokemedia.com/article/could-pr-automate-away-its-next-generation-of-leaders-in-2027/": "2026-12-17",
       "https://www.prweek.com/article/1978122/honeymoon-acquires-boise-based-creative-shop-duft-watterson": "2026-12-21",
-      "https://www.prweek.com/article/1978200/oura-senior-director-global-communications-alison-deasy-exits": "2026-12-22"
+      "https://www.prweek.com/article/1978200/oura-senior-director-global-communications-alison-deasy-exits": "2026-12-22",
+      "https://www.provokemedia.com/article/honeymoon-acquires-duft-watterson/": "2026-12-23"
     }
   }
 }
