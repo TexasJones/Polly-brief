@@ -1,7 +1,6 @@
 {
   "sections": {
     "Campaigns": {
-      "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz": "2026-12-07",
       "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors": "2026-12-08",
       "https://news.ballotpedia.org/2026/12/08/u-s-supreme-court-hears-arguments-in-case-challenging-arizonas-documentary-proof-of-citizenship-voter-list-maintenance-laws-2/": "2026-12-09",
       "https://thehill.com/homenews/campaign/6269620-khanna-el-sayed-van-hollen-turner-fain/": "2026-12-10",
@@ -13,10 +12,10 @@
       "https://www.cbsnews.com/news/gov-elect-amy-klobuchar-to-appoint-rep-kelly-morrison-to-senate/": "2026-12-22",
       "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951": "2026-12-23",
       "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight": "2026-12-24",
-      "https://www.politico.com/video/2026/12/28/meet-the-2028-holiday-power-brokers-2262222": "2026-12-28"
+      "https://www.politico.com/video/2026/12/28/meet-the-2028-holiday-power-brokers-2262222": "2026-12-28",
+      "https://thehill.com/homenews/senate/6304937-cruz-cotton-support-trump-cuba-strikes/": "2026-12-29"
     },
     "AI+Policy": {
-      "https://thehill.com/homenews/senate/6262945-tom-cotton-howard-lutnick-nvidia-commerce-department-scandal/": "2026-12-07",
       "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": "2026-12-08",
       "https://www.semafor.com/article/12/09/2026/anthropic-bans-models-from-being-used-to-break-cryptography": "2026-12-09",
       "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions": "2026-12-10",
@@ -28,10 +27,10 @@
       "https://thehill.com/policy/technology/6294145-democrats-timothee-chalamet-ai-guardrails-push/": "2026-12-22",
       "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/": "2026-12-23",
       "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967": "2026-12-24",
-      "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/": "2026-12-28"
+      "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/": "2026-12-28",
+      "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": "2026-12-29"
     },
     "Energy": {
-      "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/": "2026-12-07",
       "https://thehill.com/policy/energy-environment/6263959-trump-east-potomac-golf-course-case-baaja-permitting-reform/": "2026-12-08",
       "https://www.politico.com/news/2026/12/09/pipeline-trump-permitting-new-york-01199470": "2026-12-09",
       "https://insideclimatenews.org/news/10122026/pennsylvania-democrats-100-day-solar-strategy/": "2026-12-10",
@@ -43,10 +42,10 @@
       "https://insideclimatenews.org/news/22122026/florida-utility-will-continue-burning-coal/": "2026-12-22",
       "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/": "2026-12-23",
       "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/": "2026-12-24",
-      "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/": "2026-12-28"
+      "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/": "2026-12-28",
+      "https://www.canarymedia.com/articles/clean-energy/iran-war-energy-transition-solar-oil-electric-vehicles": "2026-12-29"
     },
     "Economy": {
-      "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/": "2026-12-07",
       "https://www.cbsnews.com/news/23-hour-stock-trading-how-it-works/": "2026-12-08",
       "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/": "2026-12-09",
       "https://thehill.com/business/6269530-watch-live-kevin-warsh-federal-reserve-rate-increase-press-conference/": "2026-12-10",
@@ -58,10 +57,10 @@
       "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/": "2026-12-22",
       "https://thehill.com/regulation/court-battles/6297422-ftc-pennsylvania-utah-roblox-lawsuit-safety/": "2026-12-23",
       "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/": "2026-12-24",
-      "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027": "2026-12-28"
+      "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027": "2026-12-28",
+      "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/": "2026-12-29"
     },
     "Legislative": {
-      "https://thehill.com/homenews/senate/6261923-abdul-elsayed-crown-publishing-book/": "2026-12-07",
       "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/": "2026-12-08",
       "https://www.politico.com/live-updates/2026/12/08/congress/senate-dems-negotiate-term-limits-plan-01200397": "2026-12-09",
       "https://thehill.com/homenews/senate/6270431-cassidy-trump-impeachment-conviction-vote/": "2026-12-10",
@@ -73,10 +72,10 @@
       "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/": "2026-12-22",
       "https://thehill.com/homenews/house/6297861-democrats-to-revive-house-diversity-office/": "2026-12-23",
       "https://www.politico.com/news/2026/12/24/katie-britt-kids-online-safety-01227027": "2026-12-24",
-      "https://www.politico.com/news/2026/12/28/zack-mullock-cape-may-new-jersey-01223961": "2026-12-28"
+      "https://www.politico.com/news/2026/12/28/zack-mullock-cape-may-new-jersey-01223961": "2026-12-28",
+      "https://thehill.com/homenews/senate/6305235-chris-coons-marco-rubio-publicly-testify/": "2026-12-29"
     },
     "Media": {
-      "https://www.mediaite.com/politics/trump-is-using-tiktoks-300-million-settlement-with-the-federal-government-to-fund-his-construction-projects-report/": "2026-12-07",
       "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/": "2026-12-08",
       "https://www.mediaite.com/media/tv/jimmy-kimmel-mocks-cnbcs-jim-cramer-for-on-air-nvidia-meltdown-did-jensen-huang-cheat-on-him-too/": "2026-12-09",
       "https://www.poynter.org/business-work/2026/pbs-public-television-professional-wrestling-local-programming/": "2026-12-10",
@@ -88,7 +87,8 @@
       "https://thehill.com/blogs/in-the-know/6295137-avengers-doomsday-record-breaking-despite-poor-reviews/": "2026-12-22",
       "https://www.poynter.org/reporting-editing/2026/mirin-fader-years-best-sports-writing-anthology/": "2026-12-23",
       "https://thehill.com/homenews/media/6299803-rogan-blasts-gop-marijuana/": "2026-12-24",
-      "https://www.mediaite.com/media/news/trump-says-cuba-is-ready-to-talk-in-flurry-of-calls-to-reporters-after-strikes/": "2026-12-28"
+      "https://www.mediaite.com/media/news/trump-says-cuba-is-ready-to-talk-in-flurry-of-calls-to-reporters-after-strikes/": "2026-12-28",
+      "https://www.poynter.org/ethics-trust/2026/dick-lehr-wrongful-conviction-investigative-journalism/": "2026-12-29"
     },
     "PR & Comms Industry": {
       "https://www.provokemedia.com/latest/article/palantir-names-daniel-roberts-to-lead-policy-communications-in-dc": "2026-12-08",
@@ -99,7 +99,8 @@
       "https://www.provokemedia.com/article/could-pr-automate-away-its-next-generation-of-leaders-in-2027/": "2026-12-17",
       "https://www.prweek.com/article/1978122/honeymoon-acquires-boise-based-creative-shop-duft-watterson": "2026-12-21",
       "https://www.prweek.com/article/1978200/oura-senior-director-global-communications-alison-deasy-exits": "2026-12-22",
-      "https://www.provokemedia.com/article/honeymoon-acquires-duft-watterson/": "2026-12-23"
+      "https://www.provokemedia.com/article/honeymoon-acquires-duft-watterson/": "2026-12-23",
+      "https://www.provokemedia.com/article/james-robinson-leaving-apco-to-lead-corporate-affairs-for-rednote/": "2026-12-29"
     }
   }
 }
