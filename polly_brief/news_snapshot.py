@@ -450,12 +450,24 @@ def _split_title_source(raw_title):
 SUMMARY_MAX_CHARS = 220
 
 
+def _plain(s):
+    """Lowercase letters and digits only, so curly quotes don't block a match."""
+    return re.sub(r'[^a-z0-9]', '', (s or '').lower())
+
+
 def _summary_from_description(raw_html, max_sentences=2, title: str = ''):
     """First sentence or two of a feed item's description, without
     WordPress boilerplate, capped at SUMMARY_MAX_CHARS. Empty if it would
     just repeat the headline."""
     text = _clean_html(raw_html)
     text = re.sub(r'\s*The post .*? appeared first on .*$', '', text)
+    # The same footer, cut off before "appeared first on": only strip it when
+    # what follows "The post" is this story's own headline.
+    cut = text.rfind('The post ')
+    if cut != -1 and title and _plain(text[cut + 9:]).startswith(_plain(title)[:20]):
+        text = text[:cut].rstrip()
+    # The Hill's newsletter items: "{beacon} Section Section The Big Story ..."
+    text = re.sub(r'^\s*\{beacon\}\s*(?:(.{3,40}?)\s+\1\s+)?(?:The Big Story\s+)?', '', text)
     text = re.sub(r'\s*(Continue reading|Read more)\s*(\.\.\.|…|»)?\s*$', '', text, flags=re.IGNORECASE)
     if not text:
         return ''
